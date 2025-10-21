@@ -1,0 +1,75 @@
+body{
+
+  *{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  
+  }
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('restaurant.png');
+  width: 100%;  
+  height: 100%;
+  background-repeat: repeat;
+  background-size: cover;
+}
+
+div{
+  float: right;
+  margin-right:30px;
+  margin-top: -350px;
+  text-decoration: none;
+}
+
+a{
+  text-decoration: none;
+  color: orange;
+  padding: 8px;
+  background-color: None;
+  font-size: 20px;
+}
+
+p{
+  color: orange;
+  font-style: italic;
+
+}
+ 
+h1{
+  color: orange;
+  margin-top: 6%;
+}
+
+
+  img{
+  width: 150px;
+  height: 150px;
+  border-radius: 100%;
+  margin-left: 30px;
+ margin-top: 20px;
+}
+
+
+button{
+  background-color: rgb(224, 139, 10);
+  color: white;
+  width: 150px;
+  height:50px;
+  border: 2px rgb(224, 139, 10) solid;
+  border-radius: 6px;
+  font-size: 19px;
+}
+
+.btn{
+   background-color: rgba(224, 139, 10, 0.4);
+  color: white;
+  width: 150px;
+  height:50px;
+  border: 2px rgb(224, 139, 10) solid;
+  border-radius: 6px;
+  margin-left: 8px;
+  font-size: 19px;
+}
+
+
+
+
+
+  
